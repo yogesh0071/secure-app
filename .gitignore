@@ -1,4 +1,4 @@
-﻿node_modules/
+node_modules/
 .env
 .env.local
 *.log
@@ -6,3 +6,4 @@ dist/
 build/
 cosign.key
 cosign.pub
+.DS_Store
