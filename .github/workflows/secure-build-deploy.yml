@@ -115,6 +115,7 @@ jobs:
         with:
           sarif_file: trivy-image.sarif
           category: trivy-image
+
         continue-on-error: true
 
       - name: Upload scan artifacts
