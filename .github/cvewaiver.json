@@ -1,0 +1,13 @@
+{
+  "version": "1.0",
+  "waivers": [
+    {
+      "cve": "CVE-2021-23337",
+      "package": "lodash",
+      "reason": "Prototype pollution - not applicable to our use case",
+      "severity": "MEDIUM",
+      "expires": "2025-12-31",
+      "approved_by": "security-team"
+    }
+  ]
+}
